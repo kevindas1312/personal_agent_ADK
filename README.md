@@ -9,7 +9,7 @@ A personal AI productivity assistant built with the **Google Agent Development K
 * **`portfolio_archiver` (Project & Milestone Tracking):** Performs JSON CRUD operations (`add` / `update`) on a local `portfolio_archive.json` database to log engineering projects, hackathons, case studies, and competition awards.
 
 ## Project Structure
-
+```
 personal_agent_ADK/
 └── personal_agent_kevin/
     ├── __init__.py
@@ -17,7 +17,7 @@ personal_agent_ADK/
     ├── tools.py              # Custom tool implementations (workbench, drafting_table, portfolio_archiver)
     ├── portfolio_archive.json # Auto-generated local project/award archive
     └── .env                  # Environment configuration (ignored by Git)
-
+```
 ## Google ADK Personal Agent Setup (Windows PowerShell)
 
 A step-by-step guide to creating and running a personal AI agent using the Google Agent Development Kit (ADK) on Windows.
